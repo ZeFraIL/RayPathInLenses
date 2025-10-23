@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RayPathInLenses</string>
+    <string-array name="lens_types">
+        <item>Converging</item>
+        <item>Diverging</item>
+    </string-array>
+</resources>
